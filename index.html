@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Take Me Trekking — Parbat.in Giveaway Entry 🏔️</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --mountain: #1B3A2D;
+  --forest: #2D5A3F;
+  --pine: #3E7C56;
+  --meadow: #5BA36B;
+  --sky: #4A90C4;
+  --sky-light: #7AB5E0;
+  --sunset: #E8734A;
+  --sunset-glow: #F59E6C;
+  --gold: #D4A843;
+  --gold-light: #E8C564;
+  --snow: #F0EDE6;
+  --cream: #FAF8F4;
+  --ink: #1A2018;
+  --muted: #6B7A68;
+  --silver: #B0B8AC;
+  --white: #F8FAF7;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+  font-size: 16px;
+}
+
+/* ── IG Bar ── */
+.ig-bar {
+  background: var(--mountain);
+  text-align: center;
+  padding: .55rem 1rem;
+  font-size: .7rem;
+  font-weight: 700;
+  color: var(--meadow);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.ig-bar a { color: var(--meadow); text-decoration: none; }
+.ig-bar a:hover { color: #fff; }
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+  background:
+    radial-gradient(ellipse at 50% 90%, rgba(91,163,107,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 10%, rgba(74,144,196,0.06) 0%, transparent 40%),
+    linear-gradient(180deg, var(--mountain) 0%, #1E4232 40%, var(--forest) 100%);
+  color: #fff;
+  z-index: 1;
+}
+
+.hero-brand {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--meadow);
+  margin-bottom: .3rem;
+  animation: fadeIn .6s ease .2s both;
+}
+.hero-site {
+  font-size: .7rem;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 1.2rem;
+  animation: fadeIn .6s ease .25s both;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--sunset);
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .35rem 1.3rem;
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+  animation: fadeIn .6s ease .3s both;
+}
+
+.hero h1 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: clamp(2.8rem, 9vw, 5rem);
+  font-weight: 700;
+  line-height: .95;
+  text-transform: uppercase;
+  margin-bottom: .5rem;
+  animation: fadeUp .7s ease .4s both;
+}
+.hero h1 .green { color: var(--meadow); }
+.hero h1 .orange { color: var(--sunset); }
+
+.hero-sub {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.5);
+  max-width: 460px;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  animation: fadeUp .7s ease .55s both;
+}
+
+/* ── Prize badges ── */
+.prizes-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+  animation: fadeUp .7s ease .65s both;
+}
+.prize-chip {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 6px;
+  padding: .6rem 1.2rem;
+  text-align: center;
+  min-width: 120px;
+}
+.prize-rank {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: .15rem;
+}
+.prize-rank.g { color: var(--gold); }
+.prize-rank.s { color: var(--silver); }
+.prize-rank.b { color: var(--sunset-glow); }
+.prize-name {
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--white);
+}
+.prize-emoji { font-size: 1.3rem; margin-bottom: .2rem; display: block; }
+
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+
+/* ── Confession Card ── */
+.confess-card {
+  position: relative;
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(91,163,107,0.15);
+  border-radius: 8px;
+  padding: 2.5rem 2rem 2rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: left;
+  animation: cardPop .7s ease .8s both;
+}
+@keyframes cardPop {
+  from { opacity:0; transform:scale(.95) translateY(16px); }
+  to { opacity:1; transform:scale(1) translateY(0); }
+}
+
+.confess-tag {
+  position: absolute;
+  top: -11px;
+  left: 24px;
+  background: var(--sunset);
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: .25rem 1rem;
+  border-radius: 2px;
+}
+
+.confess-body {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 1rem;
+}
+.confess-body .hl { color: var(--meadow); font-weight: 600; }
+.confess-body .orange { color: var(--sunset-glow); font-weight: 600; }
+.confess-body .sky { color: var(--sky-light); font-weight: 600; }
+
+.confess-sign {
+  text-align: right;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: var(--meadow);
+}
+
+.confess-footer {
+  margin-top: 1rem;
+  padding-top: .8rem;
+  border-top: 1px solid rgba(91,163,107,0.1);
+  font-size: .75rem;
+  color: rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+/* ── Sections ── */
+.section {
+  position: relative;
+  padding: 5rem 1.5rem;
+  z-index: 1;
+}
+.section-tag {
+  display: inline-block;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: .5rem;
+}
+.section h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: clamp(1.8rem, 5.5vw, 2.6rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: .5rem;
+}
+.section-desc {
+  font-size: .95rem;
+  color: var(--muted);
+  max-width: 460px;
+  line-height: 1.7;
+  margin-bottom: 2.2rem;
+}
+
+/* ── Why I Travel ── */
+.reasons-section {
+  background: var(--snow);
+  text-align: center;
+}
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+  max-width: 780px;
+  margin: 0 auto;
+}
+.r-card {
+  background: #fff;
+  border: 1px solid rgba(45,90,63,0.06);
+  border-radius: 8px;
+  padding: 1.8rem 1.5rem;
+  text-align: left;
+  transition: all .35s ease;
+  position: relative;
+  overflow: hidden;
+}
+.r-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px; height: 100%;
+  background: var(--pine);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform .3s ease;
+}
+.r-card:hover::before { transform: scaleY(1); }
+.r-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(27,58,45,0.08); }
+
+.r-emoji { font-size: 1.8rem; margin-bottom: .5rem; display: block; }
+.r-title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--mountain);
+  margin-bottom: .3rem;
+}
+.r-text {
+  font-size: .88rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ── Dream Treks ── */
+.treks-section { text-align: center; }
+.treks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.trek-card {
+  background: var(--mountain);
+  border-radius: 8px;
+  padding: 1.6rem 1.3rem;
+  text-align: center;
+  color: #fff;
+  transition: all .3s ease;
+}
+.trek-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(27,58,45,0.15); }
+.trek-emoji { font-size: 1.6rem; margin-bottom: .4rem; display: block; }
+.trek-card h3 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--meadow);
+  margin-bottom: .2rem;
+}
+.trek-card p { font-size: .78rem; color: rgba(255,255,255,0.5); line-height: 1.6; }
+.trek-need {
+  display: inline-block;
+  margin-top: .5rem;
+  font-family: 'Caveat', cursive;
+  font-size: .85rem;
+  color: var(--sunset-glow);
+}
+
+/* ── Comment ── */
+.comment-section {
+  background: var(--snow);
+  text-align: center;
+}
+.comment-box {
+  background: #fff;
+  border: 1px solid rgba(45,90,63,0.08);
+  border-radius: 8px;
+  padding: 2rem 1.8rem;
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: left;
+  box-shadow: 0 8px 28px rgba(27,58,45,0.05);
+}
+.c-user {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin-bottom: 1.2rem;
+}
+.c-avatar {
+  width: 34px; height: 34px;
+  background: var(--forest);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .65rem; color: var(--meadow); font-weight: 700;
+}
+.c-handle { font-size: .88rem; font-weight: 700; color: var(--ink); }
+.c-text {
+  font-size: .95rem;
+  color: var(--ink);
+  line-height: 1.85;
+  margin-bottom: .8rem;
+}
+.c-text .tag { color: var(--forest); font-weight: 600; }
+.c-hashtags {
+  font-size: .75rem;
+  color: var(--forest);
+  font-weight: 600;
+  line-height: 1.8;
+  opacity: .6;
+}
+
+/* ── CTA ── */
+.cta {
+  background: var(--mountain);
+  text-align: center;
+  padding: 4.5rem 1.5rem;
+  position: relative;
+  color: #fff;
+}
+.cta::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--forest), var(--sunset), var(--forest));
+}
+.cta-icon { font-size: 2.5rem; margin-bottom: .8rem; display: block; }
+.cta h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  text-transform: uppercase;
+  color: var(--meadow);
+  margin-bottom: .5rem;
+}
+.cta p {
+  font-size: .92rem;
+  color: rgba(255,255,255,0.4);
+  max-width: 420px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.7;
+}
+.cta-btn {
+  display: inline-block;
+  background: var(--sunset);
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: .85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .85rem 2.4rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+.cta-btn:hover { background: var(--sunset-glow); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(232,115,74,0.3); }
+.cta-days {
+  margin-top: 1.2rem;
+  font-size: .65rem;
+  color: rgba(255,255,255,0.2);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* ── Footer ── */
+.footer {
+  background: #0A1610;
+  text-align: center;
+  padding: 1.2rem;
+}
+.footer a {
+  font-size: .72rem;
+  font-weight: 700;
+  color: var(--meadow);
+  text-decoration: none;
+  letter-spacing: 1.5px;
+}
+.footer .sub {
+  font-size: .45rem;
+  color: rgba(255,255,255,0.06);
+  margin-top: .3rem;
+}
+
+/* ── Reveals ── */
+.reveal { opacity:0; transform:translateY(20px); transition: opacity .55s ease, transform .55s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+@media (max-width: 500px) {
+  .confess-card { padding: 2rem 1.4rem 1.6rem; }
+  .reasons-grid { grid-template-columns: 1fr; }
+  .treks-grid { grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .prizes-row { gap: .5rem; }
+  .prize-chip { min-width: 95px; padding: .5rem .8rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- IG Top -->
+<div class="ig-bar">🏔️ <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-brand">P A R B A T</div>
+  <div class="hero-site">parbat.in</div>
+  <div class="hero-badge">🚨 Giveaway Alert — 10 Days Left!</div>
+  <h1><span class="green">TAKE</span> ME<br><span class="orange">TREKKING</span></h1>
+  <p class="hero-sub">Parbat is giving away travel essentials to 3 lucky winners. I'm the guy who's been planning treks on Google Maps for 3 years without actually going. This gear might finally get me off the couch.</p>
+
+  <div class="prizes-row">
+    <div class="prize-chip">
+      <span class="prize-emoji">🎒</span>
+      <div class="prize-rank g">🥇 1st Prize</div>
+      <div class="prize-name">Trekking Bag</div>
+    </div>
+    <div class="prize-chip">
+      <span class="prize-emoji">🕶️</span>
+      <div class="prize-rank s">🥈 2nd Prize</div>
+      <div class="prize-name">Premium Sunglasses</div>
+    </div>
+    <div class="prize-chip">
+      <span class="prize-emoji">🥾</span>
+      <div class="prize-rank b">🥉 3rd Prize</div>
+      <div class="prize-name">Trekking Pole</div>
+    </div>
+  </div>
+
+  <div class="confess-card">
+    <div class="confess-tag">Travel Confession</div>
+    <div class="confess-body">
+      Dear <span class="hl">@parbat.in</span>,<br><br>
+      I have a confession. I've been saving <span class="sky">mountain reels on Instagram</span> for 3 years straight. My saved folder has more trek photos than a travel agency's website. I have <span class="orange">6 Pinterest boards</span> titled things like "Himachal 2024" and "Kodaikanal Plans."<br><br>
+      Did I go? <span class="orange">No.</span><br><br>
+      My excuse? <span class="hl">"I don't have the right gear."</span> And honestly? That's half true. My current "trekking bag" is a college backpack from 2016 with one working zipper and a strap held together by optimism. 🎒<br><br>
+      Your Parbat trekking bag would literally be the thing that converts me from an <span class="sky">armchair trekker</span> to an <span class="hl">actual trekker</span>. The sunglasses would protect my eyes from both the sun AND the embarrassment of not having proper gear. The trekking pole? My knees are already sending you a thank you note. 🙏<br><br>
+      I don't need all three prizes. <span class="hl">Any one will change my life.</span> But I wouldn't say no to all three. Just saying.
+    </div>
+    <div class="confess-sign">— The armchair trekker who's ready to stand up 🏔️</div>
+    <div class="confess-footer">📌 6 Pinterest boards. 0 actual treks. Help me fix this ratio, Parbat.</div>
+  </div>
+</section>
+
+<!-- ═══ WHY I TRAVEL ═══ -->
+<section class="section reasons-section">
+  <div class="section-tag">The Motivation</div>
+  <h2>Why I Need This Gear</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">A brutally honest breakdown of my travel situation:</p>
+
+  <div class="reasons-grid">
+    <div class="r-card reveal">
+      <span class="r-emoji">🎒</span>
+      <div class="r-title">My Current Bag Situation</div>
+      <div class="r-text">It's a 2016 college backpack. One zipper works. The laptop compartment has a mysterious stain. The rain cover disintegrated in 2019. It's not trekking gear — it's a hazard.</div>
+    </div>
+    <div class="r-card reveal">
+      <span class="r-emoji">📱</span>
+      <div class="r-title">The Reel vs Reality Gap</div>
+      <div class="r-text">My Instagram saved folder: 847 mountain reels. My actual trek count: zero. The gap between my aspirations and my actions has its own postcode. Parbat can close it.</div>
+    </div>
+    <div class="r-card reveal">
+      <span class="r-emoji">🌡️</span>
+      <div class="r-title">Chennai Heat Escapee</div>
+      <div class="r-text">I live in Chennai. It's 38°C on a good day. Mountains aren't just a want — they're a survival strategy. My body temperature needs those hill stations like plants need water.</div>
+    </div>
+    <div class="r-card reveal">
+      <span class="r-emoji">🦵</span>
+      <div class="r-title">My Knees Need a Pole</div>
+      <div class="r-text">I'm not old, but my knees think I am. A trekking pole would be the difference between reaching the summit and sitting on a rock at base camp pretending to "enjoy the view."</div>
+    </div>
+    <div class="r-card reveal">
+      <span class="r-emoji">🕶️</span>
+      <div class="r-title">Squinting Since Birth</div>
+      <div class="r-text">I don't own proper outdoor sunglasses. Every sunset photo I take, I'm squinting. Every mountain view, I'm shading my eyes with my hand. It's not a look.</div>
+    </div>
+    <div class="r-card reveal">
+      <span class="r-emoji">📸</span>
+      <div class="r-title">Content Waiting to Happen</div>
+      <div class="r-text">Give me Parbat gear and I'll give @ink__and__papers the outdoor content it's been missing. Mountain journals, trail reviews, gear shots — the whole package.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DREAM TREKS ═══ -->
+<section class="section treks-section">
+  <div class="section-tag">The Bucket List</div>
+  <h2>Treks I'll Finally Do</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">With Parbat gear, these are moving from "saved reels" to "done":</p>
+
+  <div class="treks-grid">
+    <div class="trek-card reveal">
+      <span class="trek-emoji">🏔️</span>
+      <h3>Kodaikanal</h3>
+      <p>The Tamil Nadu classic. Close enough that I have no excuse left.</p>
+      <div class="trek-need">need: bag + sunglasses</div>
+    </div>
+    <div class="trek-card reveal">
+      <span class="trek-emoji">🌲</span>
+      <h3>Munnar</h3>
+      <p>Tea plantations, misty trails, and the kind of cool air Chennai dreams about.</p>
+      <div class="trek-need">need: everything</div>
+    </div>
+    <div class="trek-card reveal">
+      <span class="trek-emoji">❄️</span>
+      <h3>Manali</h3>
+      <p>The big one. Snow, mountains, and a reason to own a trekking pole.</p>
+      <div class="trek-need">need: pole + bag</div>
+    </div>
+    <div class="trek-card reveal">
+      <span class="trek-emoji">⛰️</span>
+      <h3>Ooty</h3>
+      <p>Weekend getaway distance. No flights needed. Just gear and guts.</p>
+      <div class="trek-need">need: bag + courage</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COMMENT ═══ -->
+<section class="section comment-section">
+  <div class="section-tag">The Comment Drop</div>
+  <h2>My Entry</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">Here's what I'm dropping in the comments:</p>
+
+  <div class="comment-box reveal">
+    <div class="c-user">
+      <div class="c-avatar">P</div>
+      <div class="c-handle">@ink__and__papers</div>
+    </div>
+    <div class="c-text">
+      I've been saving mountain reels for 3 years. 847 saved. 0 actual treks. My "trekking bag" is a 2016 college backpack with one working zipper. My sunglasses are non-existent. My knees are begging for a pole. 😭<br><br>
+      <span class="tag">@parbat.in</span> — your gear is literally the only thing standing between me and my first actual trek. I've got 6 Pinterest boards planned. I just need the equipment to match the ambition. 🏔️<br><br>
+      Any prize would change my trekking life — but I wouldn't say no to that 1st prize bag. Just saying. 🎒🙏<br><br>
+      Built a whole website about it: [link] — because if effort counts, I'm your winner.
+    </div>
+    <div class="c-hashtags">
+      #Giveaway #ParbatIn #TravelEssentials #TrekkingGear #MountainCalling #ChennaiTrekker
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta">
+  <span class="cta-icon">🏔️🎒</span>
+  <h2>Parbat, get me off this couch</h2>
+  <p>I built a website, confessed my armchair trekking crimes, and shared my entire bucket list. The mountains are calling — I just need your gear to answer.</p>
+  <a href="https://instagram.com/parbat.in" target="_blank" class="cta-btn">Visit @parbat.in →</a>
+  <div class="cta-days">10 days left to participate — don't let my knees down</div>
+</section>
+
+<!-- IG Bottom -->
+<div class="ig-bar">🏔️ Packed with ambition by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<!-- Footer -->
+<div class="footer">
+  <a href="https://instagram.com/ink__and__papers" target="_blank">📸 @ink__and__papers</a>
+  <div class="sub">847 saved reels. 0 treks. this website is my first step.</div>
+</div>
+
+<script>
+// Scroll reveals
+const revEls = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 70);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revEls.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
